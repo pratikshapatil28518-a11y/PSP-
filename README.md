@@ -1,4 +1,4 @@
-# pratiksha _7
+# pratiksha_7
 Assignment 7 
 
 A=(1,2,3,4,5,6)
